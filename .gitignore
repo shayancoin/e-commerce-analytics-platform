@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# IDE and OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment and config files
+.env
+.dev.vars
+
+# Log and temporary files
+*.log
+npm-debug.log*
+
+# Docker and container-related files
+.docker/
+.dockerignore
+
